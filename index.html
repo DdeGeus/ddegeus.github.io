@@ -74,6 +74,7 @@
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>News</h2>
                 <p>
+                  <strong>[2026/12]</strong> <a href="https://adriankruse.github.io/VINO/">VINO</a> has been accepted to ICLR 2027. <br />
                   <strong>[2026/12]</strong> I will serve as an Area Chair for <a href="https://iccv.thecvf.com/">ICCV 2027</a>. <br />
                   <strong>[2026/11]</strong> We've released <a href="https://adriankruse.github.io/VINO/">VINO</a>, a self-supervised model for 3D scenes. <br />
                   <strong>[2026/10]</strong> <a href="https://arxiv.org/abs/2609.34895">LVMT</a> has been accepted to WACV 2027. Code is <a href="https://github.com/tue-mps/lvmt">available</a>. <br />
@@ -110,6 +111,56 @@
     
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
       
+
+
+       <!-- VINO -->
+      <tr onmouseout="vino_stop()" onmouseover="vino_start()">
+        <td style="padding:16px;width:20%;vertical-align:middle">
+          <div class="one">
+            <div class="two" id='vino_image'>
+              <img src='img/vino_output.jpg' width="180"></div>
+            <img src='img/vino_input.jpg' width="180">
+          </div>
+          <script type="text/javascript">
+            function vino_start() {
+              document.getElementById('vino_image').style.opacity = "1";
+            }
+
+            function vino_stop() {
+              document.getElementById('vino_image').style.opacity = "0";
+            }
+            vino_stop()
+          </script>
+        </td>
+        <td style="padding:8px;width:80%;vertical-align:middle">
+          <a href="https://adriankruse.github.io/VINO/">
+            <span class="papertitle">VINO: Revisiting 3D Representation Learning with Volume Transformers</span>
+          </a>
+          <br>
+          <a href="https://adriankruse.github.io/">Adrian Kruse</a>*,
+          <a href="https://yilmazkadir.github.io/">Kadir Yilmaz</a>*,
+          <strong>Daan de Geus</strong>,
+          <a href="https://francisengelmann.github.io/">Francis Engelmann</a>,
+          <a href="https://www.vision.rwth-aachen.de/person/1/">Bastian Leibe</a>
+          <br>
+          <em>ICLR</em>, 2027
+
+          <br>
+          <a href="https://adriankruse.github.io/VINO/">Project page</a>
+          /
+          <a href="https://arxiv.org/abs/2611.07176">arXiv</a>
+          /
+          <a href="https://github.com/AdrianKruse/VINO">Code</a>
+          /
+          <a href="https://huggingface.co/adrkruse/VINO">Models</a>
+          <p></p>
+          <p>
+          VINO is a self-supervised framework that learns semantic representations of 3D scenes without labels.
+          </p>
+        </td>
+      </tr>
+
+
 
 
        <!-- SurGe -->
